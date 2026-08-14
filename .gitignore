@@ -1,0 +1,17 @@
+# Node
+node_modules/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / scratch
+webtools/*.png
+webtools/*.json
+webtools/*_smoke.js
+
+# IDE
+.idea/
+.vscode/

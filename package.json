@@ -1,0 +1,28 @@
+{
+  "name": "dsh-vision-relay",
+  "version": "0.1.0",
+  "description": "零修改、零切换的 DeepSeek Harness 视觉能力插件：纯文本模型粘贴即读图片，云端 + 本地 Ollama 双后端自动切换，ModLens v2 风格结构化证据输出。",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "vision",
+    "multimodal",
+    "ocr",
+    "image-recognition",
+    "text-only-llm",
+    "ollama"
+  ],
+  "license": "MIT",
+  "private": false,
+  "files": [
+    "plugin.mjs",
+    "webtools",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
